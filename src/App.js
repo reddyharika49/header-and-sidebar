@@ -1,23 +1,23 @@
 import logo from './logo.svg';
 import './App.css';
+import Header from "../src/Components/HeaderComponents/Header";
+import SideBarContainer from "../src/container/SideBar-container/SideBarContainer"
+import StudentProfileContainer from './container/StudentContainers/StudentProfileCard';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+     <Header />
+
+     <aside >
+          <SideBarContainer/>
+      </aside>
+      <div className="main_content">
+        <div><h6>Harika</h6></div>
+      
+
+        </div>
+
     </div>
   );
 }
